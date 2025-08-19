@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/netflix-clone/static/css/main.88f912a2.css",
-    "main.js": "/netflix-clone/static/js/main.a74d4508.js",
-    "static/js/453.5bf47c14.chunk.js": "/netflix-clone/static/js/453.5bf47c14.chunk.js",
-    "index.html": "/netflix-clone/index.html",
-    "main.88f912a2.css.map": "/netflix-clone/static/css/main.88f912a2.css.map",
-    "main.a74d4508.js.map": "/netflix-clone/static/js/main.a74d4508.js.map",
-    "453.5bf47c14.chunk.js.map": "/netflix-clone/static/js/453.5bf47c14.chunk.js.map"
+    "main.css": "/Netflix-clone/static/css/main.88f912a2.css",
+    "main.js": "/Netflix-clone/static/js/main.5fafc039.js",
+    "static/js/453.5bf47c14.chunk.js": "/Netflix-clone/static/js/453.5bf47c14.chunk.js",
+    "index.html": "/Netflix-clone/index.html",
+    "main.88f912a2.css.map": "/Netflix-clone/static/css/main.88f912a2.css.map",
+    "main.5fafc039.js.map": "/Netflix-clone/static/js/main.5fafc039.js.map",
+    "453.5bf47c14.chunk.js.map": "/Netflix-clone/static/js/453.5bf47c14.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.88f912a2.css",
-    "static/js/main.a74d4508.js"
+    "static/js/main.5fafc039.js"
   ]
 }
